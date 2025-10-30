@@ -176,4 +176,4 @@ Here's a visual representation of how **merging** works:
 
 ---
 
-Copyright © 2025, prepared by Martin Leong.
+Copyright © 2025, updated by Wayne (originated from Martin Leong.)
