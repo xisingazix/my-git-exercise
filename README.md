@@ -68,7 +68,7 @@ You can manage the removal or exclusion of files from Git's tracking system.
 | Scenario | Command | Description |
 | :--- | :--- | :--- |
 | **Unstage a Staged File** | `git restore --staged <staged file>` | Move a file **from the staging area back to the working directory** (undoing the `git add`). |
-| **Discard Local Changes** | `git restore <modified filename>` | Discard unstaged local modifications in the working directory and revert the file to its last committed state. |
+| **Discard Local Changes** | `git restore <modified filename>` |**IMPORTANT:** Unstage the file first before using this command (`git retore --unstage <modified filename>`).Then discard unstaged local modifications in the working directory and revert the file to its last committed state. |
 | **Stop Tracking a File (but Keep It)** | `git rm --cached <file not be tracked>` | **Crucial:** Completely tell Git to stop tracking a file and remove it from the repository's index, but **keep the actual file** in the working directory. |
 
 ---
